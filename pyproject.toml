@@ -22,6 +22,9 @@ dev = [
     "types-PyYAML",
     "vulture>=2.13",
     "pip-audit>=2.7",
+    # pip arrives through pip-api, a pip-audit dependency, and the audit flags anything
+    # below 26.2 (PYSEC-2026-3721). Pinning the floor keeps the gate honest.
+    "pip>=26.2",
     "pillow>=11",
 ]
 
